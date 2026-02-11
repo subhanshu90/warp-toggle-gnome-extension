@@ -1,0 +1,27 @@
+/* WARP Toggle Extension Styles */
+
+.warp-connected {
+    color: #2ecc71;
+}
+
+.warp-disconnected {
+    color: #95a5a6;
+}
+
+.warp-status-label {
+    font-weight: bold;
+    padding: 4px 8px;
+    min-width: 200px;
+}
+
+.warp-account-label {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    padding: 2px 8px;
+    min-width: 200px;
+}
+
+/* Animate icon on hover */
+.warp-indicator:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}

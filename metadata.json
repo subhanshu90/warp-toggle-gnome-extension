@@ -1,0 +1,14 @@
+{
+  "name": "Cloudflare WARP Toggle",
+  "description": "Control Cloudflare WARP connection with a beautiful system tray toggle",
+  "uuid": "warp-toggle@cloudflare",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "version": 1,
+  "url": "https://github.com/cloudflare/warp-cli"
+}
